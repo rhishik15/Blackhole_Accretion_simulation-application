@@ -1,0 +1,298 @@
+html,
+body {
+  margin: 0;
+  background: #f3f6fb;
+  color: #050816;
+  font-family: "Avenir Next", "SF Pro Text", Inter, ui-sans-serif, system-ui,
+    -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.dashboard-root {
+  color-scheme: light;
+  font-family: "Avenir Next", "SF Pro Text", Inter, ui-sans-serif, system-ui,
+    -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.sidebar {
+  width: 324px;
+  min-width: 324px;
+  height: 100vh;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(180deg, #ffffff 0%, #f5f8fc 100%);
+  border-right: 1px solid #d7dee8;
+}
+
+.sidebar-header {
+  padding: 18px 18px 14px;
+  border-bottom: 1px solid #dbe3ee;
+}
+
+.sidebar-title {
+  color: #050816;
+  font-size: 20px;
+  font-weight: 760;
+  letter-spacing: 0;
+}
+
+.sidebar-subtitle {
+  color: #334155;
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.sidebar-chip {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 12px;
+  padding: 4px 8px;
+  border: 1px solid #bfdbfe;
+  border-radius: 999px;
+  color: #0f172a;
+  background: #eff6ff;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.sidebar-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px 14px;
+}
+
+.sidebar-section {
+  padding: 12px 0 16px;
+  border-bottom: 1px solid #dbe3ee;
+}
+
+.sidebar-section:last-child {
+  border-bottom: 0;
+}
+
+.section-title {
+  color: #050816;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.control-label {
+  color: #1f2937;
+  font-size: 11px;
+  font-weight: 720;
+  letter-spacing: 0.01em;
+  margin: 10px 0 6px;
+}
+
+.status-line {
+  color: #050816;
+  font-size: 13px;
+  font-weight: 560;
+}
+
+.sidebar .control-dropdown {
+  font-size: 13px;
+}
+
+.sidebar .control-dropdown .Select,
+.sidebar .control-dropdown .Select-control,
+.sidebar .control-dropdown .Select-menu-outer {
+  background: #ffffff !important;
+}
+
+.sidebar .control-dropdown .Select-control,
+.sidebar .control-dropdown .Select-multi-value-wrapper,
+.sidebar .control-dropdown .Select-value,
+.sidebar .control-dropdown .Select-placeholder {
+  background: #ffffff !important;
+  border-color: #94a3b8 !important;
+  color: #050816 !important;
+}
+
+.sidebar .control-dropdown .Select-control {
+  border-radius: 7px;
+  border-width: 1px;
+  min-height: 38px;
+  box-shadow: none;
+}
+
+.sidebar .control-dropdown .Select-value,
+.sidebar .control-dropdown .Select-placeholder {
+  line-height: 38px !important;
+}
+
+.sidebar .control-dropdown.is-focused .Select-control,
+.sidebar .control-dropdown .Select-control:hover {
+  border-color: #2563eb !important;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.16);
+}
+
+.sidebar .control-dropdown .Select-value-label {
+  color: #050816 !important;
+  font-weight: 650;
+}
+
+.sidebar .control-dropdown .Select-placeholder {
+  color: #475569 !important;
+  opacity: 1 !important;
+}
+
+.sidebar .control-dropdown .VirtualizedSelectOption,
+.sidebar .control-dropdown .Select-option {
+  background: #ffffff !important;
+  color: #050816 !important;
+}
+
+.sidebar .control-dropdown .Select-menu-outer {
+  background: #ffffff !important;
+  border-color: #94a3b8 !important;
+  border-radius: 7px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.38);
+  margin-top: 5px;
+  overflow: hidden;
+  z-index: 1000;
+}
+
+.sidebar .control-dropdown .VirtualizedSelectFocusedOption,
+.sidebar .control-dropdown .Select-option.is-focused {
+  background: #eaf1ff !important;
+  color: #050816 !important;
+}
+
+.sidebar .control-dropdown .Select-option.is-selected {
+  background: #dbeafe !important;
+  color: #050816 !important;
+}
+
+.sidebar .control-dropdown .Select-arrow-zone,
+.sidebar .control-dropdown .Select-clear-zone {
+  color: #334155 !important;
+}
+
+.sidebar .control-dropdown .Select-arrow {
+  border-color: #334155 transparent transparent !important;
+}
+
+.sidebar .control-dropdown.is-open .Select-arrow {
+  border-color: transparent transparent #334155 !important;
+}
+
+.sidebar .control-dropdown .Select-input > input {
+  color: #050816 !important;
+}
+
+.sidebar .control-dropdown .Select--single .Select-value {
+  background: transparent !important;
+}
+
+.sidebar .control-dropdown .Select--multi .Select-value {
+  background: #eff6ff !important;
+}
+
+.sidebar .control-dropdown .Select--multi .Select-value {
+  border: 1px solid #bfdbfe !important;
+  border-radius: 5px;
+  color: #050816 !important;
+}
+
+.sidebar .control-dropdown .Select--multi .Select-value-icon {
+  border-right-color: #bfdbfe !important;
+  color: #1e3a8a !important;
+}
+
+.sidebar .control-dropdown .Select--multi .Select-value-label {
+  color: #050816 !important;
+}
+
+.sidebar-checklist {
+  color: #050816;
+  font-size: 12px;
+  line-height: 1.4;
+  margin-top: 12px;
+}
+
+.sidebar-checklist input {
+  accent-color: #38bdf8;
+}
+
+.rc-slider-track {
+  background-color: #2563eb;
+}
+
+.rc-slider-rail {
+  background-color: #dbe3ee;
+}
+
+.rc-slider-handle {
+  background-color: #ffffff;
+  border: 2px solid #2563eb;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+}
+
+.rc-slider-handle:focus,
+.rc-slider-handle-dragging.rc-slider-handle-dragging.rc-slider-handle-dragging {
+  border-color: #1d4ed8;
+  box-shadow: 0 0 0 5px rgba(37, 99, 235, 0.18);
+}
+
+.rc-slider-mark-text {
+  color: #475569;
+  font-size: 11px;
+}
+
+.sidebar-actions {
+  padding: 14px;
+  border-top: 1px solid #dbe3ee;
+  background: rgba(255, 255, 255, 0.92);
+}
+
+.apply-button {
+  width: 100%;
+  border: 0;
+  border-radius: 7px;
+  padding: 12px 12px;
+  background: #050816;
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 760;
+}
+
+.apply-button:hover {
+  background: #1e293b;
+}
+
+.apply-button:active {
+  transform: translateY(1px);
+}
+
+.apply-state {
+  color: #334155;
+  font-size: 12px;
+  line-height: 1.35;
+  margin-top: 9px;
+  text-align: center;
+}
+
+.dash-tabs {
+  background: #eef3f8;
+}
+
+.tab-content,
+.dash-tab {
+  font-family: "Avenir Next", "SF Pro Text", Inter, ui-sans-serif, system-ui,
+    -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.js-plotly-plot .plotly .modebar {
+  right: 10px;
+  top: 8px;
+  opacity: 0.42;
+}
+
+.js-plotly-plot .plotly .modebar:hover {
+  opacity: 1;
+}

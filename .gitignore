@@ -1,0 +1,37 @@
+# Build artifacts
+build/
+*.o
+*.d
+*.bin
+sim
+xrd_spherical
+
+# Output data
+output/
+output/*.csv
+output/*.png
+output/*.gif
+*.csv
+*.tsv
+*.parquet
+*.gif
+*.png
+*.pdf
+*.docx
+*.zip
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Unrelated
+new/
+untitled folder/
